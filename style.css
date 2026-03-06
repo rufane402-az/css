@@ -1,0 +1,63 @@
+/* .qarsilama {
+    display: inline;
+    box-sizing: content-box;
+    width: 400px;
+    height: 300px;
+    background-color: rgb(249, 255, 127);
+    border: 4px solid rgb(6, 123, 101);
+    text-align: center;
+    padding: 30px;
+    margin: 30px 40px 50px 60px;
+    
+}
+
+h3 {
+    color: blueviolet;
+    font-size: 2rem;
+    text-align: center;
+    padding: 10px;
+
+}
+
+img {
+    width: 30px;
+    border: 2px solid #454545;
+}
+
+.qarsilama2 {
+    display: inline;
+    box-sizing: border-box; !important;
+    width: 400px;
+    height: 300px;
+    background-color: rgb(249, 255, 127);
+    border: 4px solid rgb(6, 123, 101);
+    text-align: center;
+    padding: 30px;
+    margin: 30px 40px 50px 60px;
+} */
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+ .yazi {
+    color: aqua;
+    border: 1px solid #787878;
+ }
+
+ .ust {
+    position: fixed;
+    background-color: blueviolet;
+ }
+
+ .alt {
+    background-color: blue;
+ }
+
+ #yeni_yazi{
+    color: brown;
+    background-color: bisque;
+ }
+
+ li:hover {color: aqua; cursor: pointer;}
